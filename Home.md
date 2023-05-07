@@ -10,7 +10,7 @@ Você pode executar o projeto de várias maneiras usando o ambiente de desenvolv
 
 O ambiente de desenvolvimento é composto por um container Docker, que contém todas as ferramentas necessárias para o desenvolvimento do projeto.
 
-[Para mais informações, veja a documentação.](./ambiente-de-desenvolvimento.md)
+[Para mais informações, veja a documentação.](./Ambiente-de-Desenvolvimento)
 
 ## 📄 Design do Software
 
